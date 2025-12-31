@@ -1,0 +1,26 @@
+/* Make container full width */
+#paragraph-container {
+    width: 100%;
+    max-width: 800px;        /* keeps layout neat */
+    margin: 20px auto;       /* center container only, not text */
+}
+
+/* Full-width paragraph box */
+#paragraph-container p {
+    display: block;
+    width: 100%;
+    border: 2px solid #444;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    background-color: #f1f1f1;
+    font-size: 20px;
+    box-sizing: border-box;
+}
+
+/* Highlight style */
+.highlight {
+    background-color: yellow !important;
+    font-weight: bold;
+    border-color: #ffcc00;
+}

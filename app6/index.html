@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Event App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="wrapper">
+        <h1 class="app-title">Event Handling app</h1>
+
+        <!-- Hover Card -->
+        <div id="hoverBox" class="hover-card">
+            <span>Hover to See Effect</span>
+        </div>
+
+        <!-- Input Logger -->
+        <div class="input-block">
+            <label for="textInput">Live Input Monitor</label>
+            <input type="text" id="textInput" placeholder="Start typing..." />
+            <small class="helper-text">Your typing will appear in console logs.</small>
+        </div>
+
+        <!-- Form -->
+        <form id="myForm" class="form-card">
+            <label for="nameField">Full Name</label>
+            <input type="text" id="nameField" placeholder="Enter your full name" />
+
+            <button type="submit" class="main-btn">Submit</button>
+
+            <p id="formMessage" class="form-msg"></p>
+        </form>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

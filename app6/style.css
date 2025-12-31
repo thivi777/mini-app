@@ -1,0 +1,137 @@
+/* Main Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+/* Background Layout */
+body {
+    background: linear-gradient(135deg, #e9efff, #f6f9ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 60px;
+}
+
+/* Main App Container */
+.wrapper {
+    width: 420px;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* Title */
+.app-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 26px;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+/* Hover Card */
+.hover-card {
+    background: #f1f5ff;
+    border: 1px solid #dce3ff;
+    padding: 40px;
+    border-radius: 16px;
+    margin-bottom: 35px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    color: #3b3b3b;
+    cursor: pointer;
+    transition: 0.35s ease;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+.hover-card:hover {
+    background: #4c78ff;
+    color: white;
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(76,120,255,0.25);
+}
+
+/* Input Block */
+.input-block {
+    margin-bottom: 30px;
+}
+
+label {
+    font-weight: 600;
+    color: #333;
+    font-size: 15px;
+}
+
+input {
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #cfd7ff;
+    outline: none;
+    font-size: 15px;
+    transition: 0.25s;
+    background: white;
+}
+
+input:focus {
+    border-color: #4c78ff;
+    box-shadow: 0 0 0 4px rgba(76,120,255,0.2);
+}
+
+/* Helper Text */
+.helper-text {
+    font-size: 13px;
+    margin-top: 6px;
+    color: #6b6b6b;
+}
+
+/* Form Card */
+.form-card {
+    background: rgba(255,255,255,0.85);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.06);
+}
+
+/* Button */
+.main-btn {
+    margin-top: 18px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #4c78ff;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.main-btn:hover {
+    background: #2f5df0;
+    transform: translateY(-2px);
+}
+
+/* Form Message */
+.form-msg {
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.form-msg.error {
+    color: #e63946;
+}
+
+.form-msg.success {
+    color: #2fa36b;
+}

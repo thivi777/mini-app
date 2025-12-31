@@ -1,0 +1,33 @@
+/* Center content on the page
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+} */
+
+/* Count display
+#count {
+    font-size: 2rem;
+    margin-bottom: 20px;
+} */
+
+/* Buttons
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+} */
+
+/* Optional: different color for reset
+#reset {
+    background-color: #f44336;
+    color: white;
+    border: none;
+}
+#reset:hover {
+    background-color: #d32f2f;
+}
+button:hover {
+    background-color: #e0e0e0;
+} */

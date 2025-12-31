@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #dae3ff, #f6f9ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding-top: 60px;
+}
+
+.container {
+    width: 420px;
+    padding: 35px;
+    background: rgba(255,255,255,0.72);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    box-shadow: 0 25px 40px rgba(0,0,0,0.08);
+}
+
+.title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-weight: 600;
+    color: #222;
+}
+
+/* Hover Box */
+.hover-box {
+    background: #eef2ff;
+    border: 1px solid #d6dcff;
+    padding: 40px;
+    border-radius: 16px;
+    margin-bottom: 35px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 18px;
+    cursor: pointer;
+    transition: .35s ease;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+}
+
+.hover-box:hover {
+    background: #4c78ff;
+    color: white !important;
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(76,120,255,0.25);
+}
+
+/* Inputs */
+.block {
+    margin-bottom: 30px;
+}
+
+label {
+    font-weight: 600;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #cfd5ff;
+    font-size: 15px;
+    transition: .25s;
+    background: white;
+    outline: none;
+}
+
+input:focus {
+    border-color: #4c78ff;
+    box-shadow: 0 0 0 4px rgba(76,120,255,0.25);
+}
+
+.note {
+    display: block;
+    margin-top: 5px;
+    color: #777;
+    font-size: 13px;
+}
+
+/* Form Box */
+.form-box {
+    padding: 25px;
+    background: rgba(255,255,255,0.8);
+    border-radius: 16px;
+    box-shadow: 0 12px 24px rgba(0,0,0,0.06);
+}
+
+/* Button */
+.btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: #4c78ff;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.btn:hover {
+    background: #345ef5;
+    transform: translateY(-2px);
+}
+
+/* Form Message */
+.form-msg {
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.form-msg.error {
+    color: #d9534f;
+}
+
+.form-msg.success {
+    color: #28a745;
+}

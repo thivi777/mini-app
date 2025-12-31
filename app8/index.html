@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Model Event App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="container">
+        <h1 class="title">Event Handling Mini App</h1>
+
+        <!-- Hover Card -->
+        <div id="hoverBox" class="hover-box">
+            <span>Hover Over Me</span>
+        </div>
+
+        <!-- Input Box -->
+        <div class="block">
+            <label for="textInput">Live Input Logger</label>
+            <input type="text" id="textInput" placeholder="Start typing..." />
+            <small class="note">Your text logs to console in real-time.</small>
+        </div>
+
+        <!-- Form -->
+        <form id="myForm" class="form-box">
+            <label for="nameField">Full Name</label>
+            <input type="text" id="nameField" placeholder="Enter your name" />
+
+            <button type="submit" class="btn">Submit</button>
+            <p id="formMessage" class="form-msg"></p>
+        </form>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
